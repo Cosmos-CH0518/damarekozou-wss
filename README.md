@@ -1,1 +1,2 @@
 # damarekozou-wss
+## eaglecraftのサーバー
